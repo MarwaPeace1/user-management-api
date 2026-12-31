@@ -157,16 +157,4 @@ src/main/resources/
 src/test/java/    # Unit tests
 ```
 
-## Security notes and next improvements
 
-This is an educational portfolio project, not a production-ready identity platform. Recommended next steps include refresh-token rotation and revocation, rate limiting on authentication endpoints, audit logging, CORS allow-list configuration, integration tests using Testcontainers, and CI quality gates. The default local database credentials and JWT secret are for development only.
-
-## Author
-
-**Your Name** — Java Backend Developer | Spring Boot | REST APIs | PostgreSQL
-
-Replace this section with your GitHub profile and contact links before publishing.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
